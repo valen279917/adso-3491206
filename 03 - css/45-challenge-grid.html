@@ -40,6 +40,43 @@
                                     background-position: 50% 20%; }
         .gallery .g { grid-area: g; background-image: url(imgs/escanor.jpg);
                                     background-position: 70% 0%; }
+
+
+        .gallery2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr ;
+            grid-template-areas:
+                "z z y x"
+                "z z v v"
+                "w u v v";
+            grid-gap: 10px;
+            min-height: 80dvh;
+
+            & * {
+                background: #663399;
+                color: #d8b3fe;
+                font-family: Arial;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border-radius: 12px;
+            }
+        }
+
+        .gallery2 .z { grid-area: z; background-image: url(imgs/satoru.jpg);
+                                    background-size: cover; }
+        .gallery2 .x { grid-area: x; background-image: url(imgs/toji.jpg); 
+                                    background-size: cover;}
+        .gallery2 .y { grid-area: y; background-image: url(imgs/yuta.jpg);
+                                    background-size: cover; }
+        .gallery2 .w { grid-area: w; background-image: url(imgs/novara.jpg); 
+                                    background-size: cover;}
+        .gallery2 .v { grid-area: v; background-image: url(imgs/megumi.jpg);
+                                    background-size: cover; }
+        .gallery2 .u { grid-area: u; background-image: url(imgs/maki.jpg);
+                                     background-size: cover; }
+
     </style>
     </head>
 <body class="css">
@@ -55,7 +92,7 @@
         <h3>Irregulary Gallery: Grid Areas</h3>
         </header>
         <section>
-            <h2 class="subtitle">Example:</h2>
+            <h2 class="subtitle">Example 1:</h2>
             <div class="gallery">
                 <div class="a"></div>
                 <div class="b"></div>
@@ -64,6 +101,19 @@
                 <div class="e"></div>
                 <div class="f"></div>
                 <div class="g"></div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="subtitle">Example 2:</h2>
+            <div class="gallery2">
+                <div class="z"></div>
+                <div class="x"></div>
+                <div class="y"></div>
+                <div class="w"></div>
+                <div class="v"></div>
+                <div class="u"></div>
+                <div class="t"></div>
             </div>
         </section>
     </main>
